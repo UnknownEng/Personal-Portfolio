@@ -1,4 +1,5 @@
 import React from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { PortfolioProvider, usePortfolio } from './context/PortfolioContext';
 import { PublicPortfolio } from './pages/PublicPortfolio';
 import { NotFound } from './pages/NotFound';
@@ -51,6 +52,7 @@ export const App: React.FC = () => (
   <ErrorBoundary fallbackTitle="Something went wrong">
     <PortfolioProvider>
       <PublicRouter />
+      <Analytics />
     </PortfolioProvider>
   </ErrorBoundary>
 );
